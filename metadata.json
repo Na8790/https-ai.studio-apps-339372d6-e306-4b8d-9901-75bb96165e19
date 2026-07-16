@@ -1,0 +1,6 @@
+{
+  "name": "تِجربة",
+  "description": "منصة التجارب المحلية والسفر الذكي - اكتشف وشارك تجارب فريدة ونظّم رحلاتك الذكية والمفاجئة مع خبرات محلية حقيقية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
